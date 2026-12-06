@@ -1,6 +1,6 @@
 # MRI Slice Inpainting
 
-**ELE640 · Part 6 · University group project**
+**ELE640 · Part 6 · Individual university project by Mahdi (`@mahdinass`)**
 
 How accurately can a model reconstruct a missing square in a 2D T1-weighted MRI slice? This PyTorch project builds the masked dataset, compares several model designs, and refines an attention U-Net generator to reduce reconstruction error inside the missing region.
 
@@ -58,4 +58,4 @@ The portfolio copy includes source and aggregate historical results. MRI files, 
 
 ## Project scope and credit
 
-This is an academic group project. The methods and results describe team work. The task uses simulated square occlusions on 2D slices and has no clinical validation. Please request permission before redistributing the project code or materials.
+Mahdi (`@mahdinass`) carried out the full project, from MRI preprocessing and mask generation to model training, refinement, and evaluation. The task uses simulated square occlusions on 2D slices and has no clinical validation. Please request permission before redistributing the project code or materials.
